@@ -1,6 +1,6 @@
 # JSON Toolbox Privacy Policy / JSON 工具箱隐私政策
 
-Last updated: December 11, 2026. Applies to version 2.2.0.
+Last updated: December 11, 2026. Applies to version 2.2.1.
 
 JSON Toolbox processes JSON, JSONC/JSON5, YAML, Properties and text locally in your browser for formatting, minification, escaping, viewing, conversion and comparison, and optionally formats JSON responses in web pages when you invoke or enable it. The extension does not collect, upload, sell or share user data with third parties.
 
@@ -33,7 +33,7 @@ For privacy questions, contact the developer using the contact email shown on th
 
 ## 中文
 
-更新日期：2026年12月11日。适用版本：2.2.0。
+更新日期：2026年12月11日。适用版本：2.2.1。
 
 JSON 工具箱用于在浏览器本地格式化、压缩、转义、查看、转换（JSONC/JSON5、JSON ↔ YAML、`.properties`）和比较 JSON，并在你主动触发或开启可选设置时格式化网页中的 JSON。扩展不收集、上传、出售或与第三方共享用户数据。
 
