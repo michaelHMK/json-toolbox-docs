@@ -16,7 +16,7 @@ JSON Toolbox is a Chrome extension (Manifest V3) for formatting, viewing, minify
 - **Format Converter**: Convert between JSON (including JSONC/JSON5), YAML 1.2, and Java/Spring `.properties` in one page (`Properties → YAML`, `Properties → JSON`, and reverse flattening), with optional **Flat JSON** dot-key output (`YAML → JSON` and `Properties → JSON`, ideal for etcd / ConfigMap), **String values** (`YAML → JSON`), safe quoting, multiline block scalars, preserved number literals, optional type inference, multi-document YAML array output, alias protection, and in-place direction swap.
 - **JSON Compare**: Structural diff by path (added, removed, changed, and type-changed) with array index or key-field matching (e.g., `id`), ignored paths, full tree highlights or diffs-only filtering, change navigation, and line-level formatted text diff. Input drawers auto-collapse after comparison with a summary bar to expand or swap.
 - **JSON Minify & Escape / Unescape**: Single-line whitespace removal (with lenient JSONC/JSON5 fallback) and JSON string escape/unescape with in-place direction swap and one-click copy.
-- **Large Inputs, File Import & Result Download**: Import UTF-8 files via file picker or drag-and-drop across all five tool pages (`.json` and `.properties` up to 50 MiB; `.yaml` / `.yml` up to 10 MiB for YAML source modes). Large imports, pastes, or long lines open in a virtualized editor, and **Save result** downloads the complete output as a local UTF-8 file.
+- **Large Inputs, File Import & Result Download**: Import UTF-8 files via file picker or drag-and-drop across all five tool pages (`.json` and `.properties` up to 50 MiB; `.yaml` / `.yml` up to 10 MiB for YAML source modes). All text inputs and outputs soft-wrap long lines without horizontal scrolling—large imports, pastes, or long lines open in a virtualized editor—and **Save result** downloads the complete output as a local UTF-8 file.
 - **Webpage JSON Formatting**:
   - Highlight text on any page and right-click **Open selection in JSON Toolbox** (up to 50 MiB via a one-time in-memory handoff).
   - Right-click any page and choose **Format JSON on this page** for on-demand formatting using temporary `activeTab` access.
@@ -71,7 +71,7 @@ JSON 工具箱是一款 Chrome 扩展（Manifest V3），提供 JSON / JSONC / J
 - **格式转换**：在同一页面内完成 JSON（含 JSONC/JSON5）、YAML 1.2 与 Java/Spring `.properties` 互转（支持 `Properties → YAML`、`Properties → JSON` 及反向展平），支持可选**平铺 JSON** 点号键输出（`YAML → JSON` 与 `Properties → JSON`，适合 etcd / ConfigMap）与**值转为字符串**（`YAML → JSON`），提供安全引号、多行块标量、保留数位精度、可选类型推断、多文档 YAML 转 JSON 数组、别名防护与原位方向互换。
 - **JSON 对比**：按路径展示结构差异（新增、删除、值变更、类型变化），支持数组按下标或键字段（如 `id`）配对、忽略指定路径、完整树高亮差异或「只看差异」模式、逐项跳转与格式化文本逐行 Diff；对比完成后自动折叠输入区，可通过顶部摘要条随时展开或交换输入。
 - **JSON 压缩与转义 / 去转义**：去除空白压缩为单行（兼容 JSONC / JSON5 宽松输入），以及 JSON 字符串转义与还原，支持原位交换方向与一键复制。
-- **大文件导入、大文本编辑与结果下载**：五个工具页面均支持选择或拖放导入 UTF-8 本地文件（`.json` 与 `.properties` 单个上限 50 MiB；YAML 源模式的 `.yaml` / `.yml` 上限 10 MiB）；大文件、长文本粘贴或超长单行会在虚拟编辑器中直接打开，点击**保存结果**可下载完整的本地 UTF-8 文件。
+- **大文件导入、大文本编辑与结果下载**：五个工具页面均支持选择或拖放导入 UTF-8 本地文件（`.json` 与 `.properties` 单个上限 50 MiB；YAML 源模式的 `.yaml` / `.yml` 上限 10 MiB）；所有文本输入与输出框均自动软折行且无需横向滚动，大文件、长文本粘贴或超长单行会在虚拟编辑器中直接打开，点击**保存结果**可下载完整的本地 UTF-8 文件。
 - **网页 JSON 格式化**：
   - 选中任意网页文本后右键「**在 JSON 工具箱中打开选中内容**」（上限 50 MiB，通过纯内存一次性令牌传递）。
   - 在任意标签页右键「**格式化此页 JSON**」，通过临时 `activeTab` 权限按需美化当前页。
